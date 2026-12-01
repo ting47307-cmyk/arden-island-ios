@@ -43,7 +43,7 @@ final class AppModel: ObservableObject {
     private var interrupted = false
 
     init() {
-        serverURL = UserDefaults.standard.string(forKey: "server.url") ?? "http://192.168.1.2:8787"
+        serverURL = UserDefaults.standard.string(forKey: "server.url") ?? "https://island.ardenshome.xyz/t/YOUR_TOKEN"
         standbyEnabled = UserDefaults.standard.object(forKey: "standby.enabled") as? Bool ?? true
         island = IslandController(inputs: { [weak self] in
             guard let self else { return (false, false) }
