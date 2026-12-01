@@ -3,7 +3,7 @@
 # Change the two bundle identifiers to your own before building.
 name: IslandDemo
 options:
-  bundleIdPrefix: dev.example
+  bundleIdPrefix: com.ting
 settings:
   base:
     SWIFT_VERSION: "5.0"
@@ -25,12 +25,12 @@ targets:
       - sdk: ActivityKit.framework
     settings:
       base:
-        PRODUCT_BUNDLE_IDENTIFIER: dev.example.islanddemo
+        PRODUCT_BUNDLE_IDENTIFIER: com.ting.ardenisland
         GENERATE_INFOPLIST_FILE: NO
     info:
       path: App/Info.plist
       properties:
-        CFBundleDisplayName: IslandDemo
+        CFBundleDisplayName: ArdenIsland
         CFBundleExecutable: $(EXECUTABLE_NAME)
         CFBundleIdentifier: $(PRODUCT_BUNDLE_IDENTIFIER)
         CFBundleInfoDictionaryVersion: "6.0"
@@ -60,12 +60,12 @@ targets:
       - sdk: ActivityKit.framework
     settings:
       base:
-        PRODUCT_BUNDLE_IDENTIFIER: dev.example.islanddemo.island
+        PRODUCT_BUNDLE_IDENTIFIER: com.ting.ardenisland.island
         GENERATE_INFOPLIST_FILE: NO
     info:
       path: Island/Info.plist
       properties:
-        CFBundleDisplayName: IslandDemo
+        CFBundleDisplayName: ArdenIsland
         CFBundleExecutable: $(EXECUTABLE_NAME)
         CFBundleIdentifier: $(PRODUCT_BUNDLE_IDENTIFIER)
         CFBundleInfoDictionaryVersion: "6.0"
